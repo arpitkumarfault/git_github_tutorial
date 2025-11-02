@@ -1,4 +1,4 @@
-const button = document.getElementsByClassName('button')
-button.addEventListeners('click',()=>{
-    alert("hellow developers")
+const button = document.getElementById('button');
+button.addEventListener('click',()=>{
+    alert("hello world")
 })
